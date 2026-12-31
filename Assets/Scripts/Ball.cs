@@ -3,16 +3,19 @@ using UnityEngine;
 
 public class Ball : MonoBehaviour
 {
-    private bool stickToPlayer;
     [SerializeField] private Transform transformPlayer;
-    [SerializeField] private Transform playerBallPosition;
+    private bool stickToPlayer;
+    private Transform playerBallPosition;
     private float ballSpeed;
     private Vector3 previousLocation;
+    Player scriptPlayer;
 
+    public bool StickToPlayer { get => stickToPlayer; set => stickToPlayer = value; }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-       
+        playerBallPosition = transformPlayer.Find("ballLocation");
+        scriptPlayer = transformPlayer.GetComponent<Player>();
     }
 
     // Update is called once per frame
@@ -24,6 +27,7 @@ public class Ball : MonoBehaviour
             if (distanceToPlayer < 1f)
             {
                 stickToPlayer = true;
+                scriptPlayer.BallAttachedToPlayer = this;
             }
         }
         else
