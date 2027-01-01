@@ -35,8 +35,8 @@ public class Player : MonoBehaviour
 
                 Rigidbody rigidbody = ballAttachedToPlayer.transform.gameObject.GetComponent<Rigidbody>();
                 Vector3 shootdirection = transform.forward;
-                shootdirection.y += 0.3f;
-                rigidbody.AddForce(transform.forward * 20f, ForceMode.Impulse);
+                shootdirection.y += 0.25f;
+                rigidbody.AddForce(shootdirection.normalized * 20f, ForceMode.Impulse);
 
                 ballAttachedToPlayer = null;
             }

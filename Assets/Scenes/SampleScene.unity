@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!4 &131671496 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 512015621493318002, guid: e3b16610630bf2c44aab07dd5d0cbace, type: 3}
+  m_PrefabInstance: {fileID: 4109828459148627872}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -297,6 +302,10 @@ PrefabInstance:
     - target: {fileID: 3342838745659512416, guid: 49dcdf28f9be8c948ab7eb40cddee894, type: 3}
       propertyPath: m_Name
       value: Goal_Net (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4174684075916648836, guid: 49dcdf28f9be8c948ab7eb40cddee894, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -957,7 +966,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1499257700}
   m_Layer: 8
-  m_Name: ballPosition
+  m_Name: ballLocation
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1265,6 +1274,83 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3345275003919470819}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &211291949882066100
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 16.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 1094464630124548094, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1612044017043851500, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: ball
+      value: 
+      objectReference: {fileID: 131671496}
+    - target: {fileID: 1612044017043851500, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: diveSpeed
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 1612044017043851500, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: moveSpeed
+      value: 4.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1612044017043851500, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: minShotSpeed
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 1612044017043851500, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: diveTriggerDistance
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6334824507314675669, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
+      propertyPath: m_Name
+      value: character_goalkeeper
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d5bc1370c27930d499e6ffb664b2f7df, type: 3}
 --- !u!1 &263793179372868521
 GameObject:
   m_ObjectHideFlags: 0
@@ -1538,6 +1624,7 @@ MonoBehaviour:
   look: {x: 0, y: 0}
   jump: 0
   sprint: 0
+  shoot: 0
   analogMovement: 0
   lookFromTouch: 0
   cursorLocked: 1
@@ -2556,6 +2643,7 @@ GameObject:
   - component: {fileID: 1309323688128516393}
   - component: {fileID: 627253693045689206}
   - component: {fileID: 539999824524689725}
+  - component: {fileID: 7747664019407432755}
   m_Layer: 8
   m_Name: PlayerArmature
   m_TagString: Player
@@ -2653,7 +2741,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 512015621493318002, guid: e3b16610630bf2c44aab07dd5d0cbace, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.017
+      value: 10.47
       objectReference: {fileID: 0}
     - target: {fileID: 512015621493318002, guid: e3b16610630bf2c44aab07dd5d0cbace, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2661,7 +2749,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 512015621493318002, guid: e3b16610630bf2c44aab07dd5d0cbace, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 8.2
+      value: -2.6
       objectReference: {fileID: 0}
     - target: {fileID: 512015621493318002, guid: e3b16610630bf2c44aab07dd5d0cbace, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2695,14 +2783,6 @@ PrefabInstance:
       propertyPath: transformPlayer
       value: 
       objectReference: {fileID: 6932084512398523132}
-    - target: {fileID: 1405024734717525488, guid: e3b16610630bf2c44aab07dd5d0cbace, type: 3}
-      propertyPath: playerBallPosition
-      value: 
-      objectReference: {fileID: 1499257700}
-    - target: {fileID: 3578258118224878947, guid: e3b16610630bf2c44aab07dd5d0cbace, type: 3}
-      propertyPath: m_IsKinematic
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4004503942564869679, guid: e3b16610630bf2c44aab07dd5d0cbace, type: 3}
       propertyPath: m_Name
       value: ADIDAS_CHAMPIONS_LEAGE
@@ -4150,6 +4230,18 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &7747664019407432755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3646997879741254726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af79e54774b3ef047b98b0d87767554c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player
 --- !u!1 &7930284855738708080
 GameObject:
   m_ObjectHideFlags: 0
@@ -4769,3 +4861,4 @@ SceneRoots:
   - {fileID: 450156634}
   - {fileID: 490641364}
   - {fileID: 4109828459148627872}
+  - {fileID: 211291949882066100}

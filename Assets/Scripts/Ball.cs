@@ -9,11 +9,15 @@ public class Ball : MonoBehaviour
     private float ballSpeed;
     private Vector3 previousLocation;
     Player scriptPlayer;
+    private Vector3 startPos;
+    private Rigidbody rb;
 
     public bool StickToPlayer { get => stickToPlayer; set => stickToPlayer = value; }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        startPos = transform.position;
+        rb = GetComponent<Rigidbody>();
         playerBallPosition = transformPlayer.Find("ballLocation");
         scriptPlayer = transformPlayer.GetComponent<Player>();
     }
@@ -38,5 +42,19 @@ public class Ball : MonoBehaviour
             transform.Rotate(new Vector3(transformPlayer.right.x, 0, transformPlayer.right.z), ballSpeed, Space.World);
             previousLocation = currentLocation;
         }
+    }
+    public void ResetBall()
+    {
+        stickToPlayer = false;
+        if (scriptPlayer != null)
+        {
+            scriptPlayer.BallAttachedToPlayer = null;
+        }
+        if (rb != null)
+        {
+            rb.linearVelocity = Vector3.zero;
+            rb.angularVelocity = Vector3.zero;
+        }
+        transform.position = startPos;
     }
 }
